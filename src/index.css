@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos para que todo se vea perfecto */
+body {
+  margin: 0;
+  background-color: #f0f9ff !important; /* Fondo azul clarito */
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.grid { 
+  display: grid !important; 
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important; 
+  gap: 1.5rem !important; 
+  padding: 1.5rem !important;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.rounded-3xl { border-radius: 2rem !important; }
+.p-8 { padding: 2.5rem 1rem !important; }
+.text-white { color: white !important; }
+.text-center { text-align: center !important; }
+.shadow-lg { box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1) !important; }
+
+/* Para centrar el título y el buscador */
+header, .max-w-2xl {
+  text-align: center !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+@layer components {
+  /* Estilo para los botones de las listas de palabras */
+  .word-card {
+    @apply p-6 rounded-2xl bg-white shadow-sm border-2 border-transparent 
+    active:scale-95 transition-all flex justify-between items-center mb-3;
+  }
+  
+  /* Estilo para los títulos de sección */
+  .section-title {
+    @apply text-2xl font-bold text-blue-900 mb-6 flex items-center gap-2;
+  }
+}

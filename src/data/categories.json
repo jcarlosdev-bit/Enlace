@@ -1,0 +1,6 @@
+[
+  { "id": "urgente", "label": "Urgente", "icon": "⚡", "color": "#E63946" },
+  { "id": "mundo-vivo", "label": "Mundo Vivo", "icon": "🌿", "color": "#2D6A4F" },
+  { "id": "entorno-objetos", "label": "Hogar", "icon": "🏠", "color": "#457B9D" },
+  { "id": "profesiones", "label": "Profesiones", "icon": "💼", "color": "#6B4226" }
+]
