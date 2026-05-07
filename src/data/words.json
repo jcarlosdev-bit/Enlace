@@ -402,6 +402,14 @@
   { "id": 397, "word": "Terapeuta", "category": "profesiones", "icon": "🧘", "hints": { "functional": ["ayuda", "recuperación", "ejercicio", "mejora"], "action": ["enseñar", "apoyar", "guiar"] } },
   { "id": 398, "word": "Celador", "category": "profesiones", "icon": "🚑", "hints": { "functional": ["hospital", "ayuda", "mover cama", "transporte"], "action": ["empujar", "llevar", "ayudar"] } },
   { "id": 399, "word": "Auxiliar", "category": "profesiones", "icon": "🤝", "hints": { "functional": ["ayuda", "apoyo", "cuidar", "acompañar"], "action": ["asistir", "limpiar", "ayudar"] } },
-  { "id": 400, "word": "Voluntario", "category": "profesiones", "icon": "🧡", "hints": { "functional": ["ayuda", "gratis", "corazón", "personas"], "action": ["dar", "acompañar", "ayudar"] } }
+  { "id": 400, "word": "Voluntario", "category": "profesiones", "icon": "🧡", "hints": { "functional": ["ayuda", "gratis", "corazón", "personas"], "action": ["dar", "acompañar", "ayudar"] } },
+  { "id": "arq_1",
+  "word": "Arquitecto",
+  "icon": "🏗️",
+  "category": "profesiones",
+  "hints": {
+    "functional": ["Persona que diseña y proyecta edificios, casas y construcciones."]
+  }
+}
 ]
   
